@@ -1,5 +1,11 @@
 # 方寸造园 · 源码与投影备份
 
+## v8.8 六主题造景研习集
+
+[源码、单体投影和六张教学草图](./fangcun-garden-atlas-v8.8.zip) · [v8.7.1 回滚备份](./fangcun-garden-atlas-v8.7.1.zip)
+
+现代栏 15 件、徽派主建筑改建 5 座、中世纪四个可搭配的街巷小件。互动计数在线上仍是本机记录；共享统计服务为独立验收源码，不在生产启用。
+
 这是私有备份仓库，不用于部署 [方寸造园公开网站](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/)。
 
 ## v8.7 五主题建筑集
