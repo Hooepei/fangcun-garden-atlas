@@ -1,12 +1,22 @@
-# 方寸造园 · v8.6
+# 方寸造园 · 源码与投影备份
 
-Minecraft Java 26.3 建筑组件图鉴。线上版本为 [v8.6](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/)；历史版本是独立源码快照，不用于覆盖网站。
+这是私有备份，不是网站的部署仓库。当前公开网站仍运行 [v8.6](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/)。
 
-- `dist/index.html` 和 `dist/assets/`：前端源文件。
-- `tools/`：原源码中的构建与检查工具（不同版本各有差异）。
-- `dist/projections/`：原创建筑的 Litematica 投影。
-- 源版本标识：`fa124e06aba97d626b5eb9c4128911cd0007fae5`。
+## 下载
 
-在项目根目录运行 `python -m http.server 8080 --directory dist`，浏览器打开 http://localhost:8080/。此备份不包含 Minecraft JAR、原版资源、烘焙材质场景和预览图，因此静态页面的图片、纹理 3D 等无法直接完整重现。恢复时使用自己合法安装的 Minecraft Java 26.3 客户端资源及相应 `tools/` 脚本；旧版不保证可用同一命令重建。投影文件可独立下载，不需要网页材质。
+[v8](./fangcun-garden-atlas-v8.zip) · [v8.1](./fangcun-garden-atlas-v8.1.zip) · [v8.2](./fangcun-garden-atlas-v8.2.zip) · [v8.3](./fangcun-garden-atlas-v8.3.zip) · [v8.4](./fangcun-garden-atlas-v8.4.zip) · [v8.5](./fangcun-garden-atlas-v8.5.zip) · [v8.6](./fangcun-garden-atlas-v8.6.zip) · [v17](./fangcun-garden-atlas-v17.zip) · [v18.1](./fangcun-garden-atlas-v18.1.zip) · [v18.2](./fangcun-garden-atlas-v18.2.zip) · [v18.3](./fangcun-garden-atlas-v18.3.zip) · [v18.4](./fangcun-garden-atlas-v18.4.zip) · [v19](./fangcun-garden-atlas-v19.zip) · [v20](./fangcun-garden-atlas-v20.zip)
 
-`main` 跟进 v8 系列；v17–v20 使用各自的归档分支和版本标签。不含私密红石工程或站点配置。
+每个 ZIP 都包含该代源码及 Litematica 投影。解压后在 `dist/projections/` 找 `.litematic`。v8.6 共 115 个投影文件。
+
+## 在本地恢复 Git 版本
+
+下载 [Git 历史包](./fangcun-garden-atlas-history.bundle)，它包含 14 个快照标签和历史归档分支。GitHub 上的 `main` 只存放备份文件，不等于历史包内的源码分支。
+
+```bash
+git clone fangcun-garden-atlas-history.bundle fangcun-garden-atlas-source
+cd fangcun-garden-atlas-source
+git tag -l
+git switch --detach v8.6
+```
+
+[版本清单](./versions.json) 列有每代来源、投影数量和 ZIP 的 SHA-256。备份未包含游戏 JAR、原版资源、烘焙材质场景或预览图；不能直接还原线上纹理效果。原始站点未改动。
