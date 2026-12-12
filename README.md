@@ -1,5 +1,11 @@
 # 方寸造园 · 源码与投影备份
 
+## v8.10 · 圣诞雪铃堡
+
+[原站城堡 3D](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/#christmas/build/christmas-snowbell-castle) · [GitHub Pages](https://hooepei.github.io/fangcun-garden-atlas/?v=8.10#christmas/build/christmas-snowbell-castle) · [源码与投影备份](./fangcun-garden-atlas-v8.10.zip)
+
+五座覆雪铜顶塔楼、彩窗礼堂、工坊与双层图纸。Java 26.3，81 × 46 × 73 格。
+
 ## v8.9 · 七套旧图翻新与现代建筑扩充
 
 [源码、投影和七张 SVG 草图](./fangcun-garden-atlas-v8.9.zip) · [方寸造园原站](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/) · [GitHub Pages 镜像](https://hooepei.github.io/fangcun-garden-atlas/)
