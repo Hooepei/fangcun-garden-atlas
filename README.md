@@ -1,5 +1,13 @@
 # 方寸造园 · 源码与投影备份
 
+## v8.11 · 樱缎城堡与翠冠城堡
+
+[Hello Kitty · 樱缎城堡 3D](https://hooepei.github.io/fangcun-garden-atlas/?v=8.11#kitty/build/kitty-ribbon-palace) · [中世纪 · 赤旌翠冠城堡 3D](https://hooepei.github.io/fangcun-garden-atlas/?v=8.11#medieval/build/medieval-verdigris-crown) · [源码与投影备份](./fangcun-garden-atlas-v8.11.zip)
+
+樱缎城堡有七座粉色尖塔、白猫浮雕和心形水庭，宽 77 格、高 73 格、深 66 格。沿主殿双折梯可以登上二层寝宫。翠冠城堡以双塔门楼和铜顶钟楼为中心，宽 79 格、高 71 格、深 71 格。
+
+两座建筑均适用 Java 26.3。详情页提供立体预览、室内剖视图、施工定位图与单体投影。此版备份包含两座新增城堡的预览和场景，完整站点沿用 Pages 分支的历史资源。Hello Kitty 主题建筑为非官方同人设计。
+
 ## v8.10 · 圣诞雪铃堡
 
 [原站城堡 3D](https://fangcun-garden-atlas.naturalbride4.chatgpt.site/#christmas/build/christmas-snowbell-castle) · [GitHub Pages](https://hooepei.github.io/fangcun-garden-atlas/?v=8.10#christmas/build/christmas-snowbell-castle) · [源码与投影备份](./fangcun-garden-atlas-v8.10.zip)
