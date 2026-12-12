@@ -1,4 +1,4 @@
-name: Publish Fangcun Atlas v8.11
+name: Publish Fangcun Atlas v8.12
 on:
   push:
     branches: [pages-v8.8]
@@ -19,28 +19,33 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Verify base and apply three incremental updates
+      - name: Verify base and apply four incremental updates
         shell: bash
         run: |
           cat atlas-v88-{00,01,02,03,04,05,06,07,08,09} > "$RUNNER_TEMP/fangcun-v8.8-pages.zip"
           echo '76751cd2e31159a96aacb5ea44e019ac54e95690d96f20ee5dc0c576c48ad1b8  fangcun-v8.9-pages-delta.zip' | sha256sum -c -
           echo '1f7aa15d2704b366dbf3da00e96ea6defcc12c72e9f7790446fa7aa72920ef7b  fangcun-v8.10-pages-delta.zip' | sha256sum -c -
           echo 'f60e369e6cd93567c568805be2f075f91659628dcdf6f2ef9143c58d21232fcd  fangcun-v8.11-pages-delta.zip' | sha256sum -c -
+          echo 'b7540c5c6d76a299073799d24e4fdab8e4070a669e9dc623c17e50232eafcb5f  fangcun-v8.12-pages-delta.zip' | sha256sum -c -
           cd "$RUNNER_TEMP"
           echo '98569f1611c0f28e24db4aa50c72853e2b1f7bf4b3d9f302e081058e3e68654e  fangcun-v8.8-pages.zip' | sha256sum -c -
           unzip -q fangcun-v8.8-pages.zip -d site
           unzip -qo "$GITHUB_WORKSPACE/fangcun-v8.9-pages-delta.zip" -d site
           unzip -qo "$GITHUB_WORKSPACE/fangcun-v8.10-pages-delta.zip" -d site
           unzip -qo "$GITHUB_WORKSPACE/fangcun-v8.11-pages-delta.zip" -d site
-          grep -q 'app-v8.11.js' site/index.html
+          unzip -qo "$GITHUB_WORKSPACE/fangcun-v8.12-pages-delta.zip" -d site
+          grep -q 'app-v8.12.js' site/index.html
+          grep -q 'winterstar-v8.12.js' site/index.html
+          test -s site/assets/voxel-v812.js
+          test -s site/assets/viewer-v82/christmas-winterstar.light
           grep -q 'castles-v8.11.js' site/index.html
-          for id in kitty-ribbon-palace medieval-verdigris-crown; do
+          for id in kitty-ribbon-palace medieval-verdigris-crown christmas-winterstar; do
             test -s "site/assets/viewer-v82/$id.scene"
             test -s "site/assets/models/$id.webp"
             test -s "site/projections/$id.litematic"
           done
           test -s site/assets/viewer-v82/christmas-snowbell-castle-v810.scene
-          test "$(find site -type f -name '*.litematic' | wc -l)" -eq 255
+          test "$(find site -type f -name '*.litematic' | wc -l)" -eq 256
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
