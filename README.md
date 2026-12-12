@@ -1,5 +1,11 @@
 # 方寸造园 · 源码与投影备份
 
+## v8.12 · 冬星圣诞城堡
+
+[打开冬星城堡 3D](https://hooepei.github.io/fangcun-garden-atlas/?v=8.12#christmas/build/christmas-winterstar) · [下载投影](https://hooepei.github.io/fangcun-garden-atlas/projections/christmas-winterstar.litematic) · [施工定位图](https://hooepei.github.io/fangcun-garden-atlas/assets/models/christmas-winterstar-blueprint.svg) · [源码与投影备份](./fangcun-garden-atlas-v8.12.zip)
+
+圣诞栏新增冬星城堡，原雪铃堡保留。宽 99 格、高 108 格、深 87 格，共 90,323 个非空气方块、82 种材料。打开详情后点「点亮雪夜」可在同一视角切换日景与灯光。图集收录全堡剖视、礼堂、金钟层和双层定位图。
+
 ## v8.11 · 樱缎城堡与翠冠城堡
 
 [Hello Kitty · 樱缎城堡 3D](https://hooepei.github.io/fangcun-garden-atlas/?v=8.11#kitty/build/kitty-ribbon-palace) · [中世纪 · 赤旌翠冠城堡 3D](https://hooepei.github.io/fangcun-garden-atlas/?v=8.11#medieval/build/medieval-verdigris-crown) · [源码与投影备份](./fangcun-garden-atlas-v8.11.zip)
