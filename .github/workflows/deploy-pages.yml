@@ -1,0 +1,37 @@
+name: Publish Fangcun Atlas v8.8
+on:
+  push:
+    branches: [pages-v8.8]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: fangcun-atlas-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and extract the v8.8 site
+        shell: bash
+        run: |
+          cat atlas-v88-{00,01,02,03,04,05,06,07,08,09} > "${RUNNER_TEMP}/fangcun-v8.8-pages.zip"
+          cd "${RUNNER_TEMP}"
+          echo "98569f1611c0f28e24db4aa50c72853e2b1f7bf4b3d9f302e081058e3e68654e  fangcun-v8.8-pages.zip" | sha256sum -c -
+          unzip -q fangcun-v8.8-pages.zip -d site
+          test -s site/index.html
+          test -s site/assets/atlas-data-v8.8.js
+          test "$(find site -type f -name '*.litematic' | wc -l)" -ge 230
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - uses: actions/deploy-pages@v4
+        id: deployment
